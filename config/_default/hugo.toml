@@ -1,8 +1,11 @@
 baseURL = "https://bitrot.me"
 defaultContentLanguage = "en"
 enableRobotsTXT = true
-paginate = 10
+theme = "PaperMod"
 summarylength = 0
+
+[pagination]
+pagerSize = 10
 
 [build]
   writeStats = true
